@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "IDEoS6kpViQHVhrOMrh5eBkbXNuWhkQXYFtRHMnkU7g=",
+  "Source": "MarketSignal.Api",
+  "BasePath": "_content/MarketSignal.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,47 @@
+marketsignal/**/bin/
+marketsignal/**/obj/
+marketsignal/**/node_modules/
+marketsignal/**/.env
+marketsignal/**/.env.local
+marketsignal/**/trump_posts.jsonl
+marketsignal/**/dist/
+
+
+# dependencies
+node_modules/
+
+# nextjs
+.next/
+out/
+
+# production
+build/
+dist/
+
+# env files
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# logs
+*.log
+npm-debug.log*
+
+# misc
+.DS_Store
+Thumbs.db
+
+# vscode
+.vscode/
+
+# typescript
+*.tsbuildinfo
+
+# python virtual env
+.venv/
+venv/
+
+# python cache
+__pycache__/
+*.pyc

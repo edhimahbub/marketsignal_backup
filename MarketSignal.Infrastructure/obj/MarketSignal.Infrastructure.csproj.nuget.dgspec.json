@@ -1,0 +1,228 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\Intern\\MarketSignal\\MarketSignal.Infrastructure\\MarketSignal.Infrastructure.csproj": {}
+  },
+  "projects": {
+    "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj",
+        "projectName": "MarketSignal.Application",
+        "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj",
+        "packagesPath": "C:\\Users\\Edhi\\.nuget\\packages\\",
+        "outputPath": "D:\\Intern\\MarketSignal\\MarketSignal.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Edhi\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj": {
+                "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj",
+        "projectName": "MarketSignal.Domain",
+        "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj",
+        "packagesPath": "C:\\Users\\Edhi\\.nuget\\packages\\",
+        "outputPath": "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Edhi\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MongoDB.Bson": {
+              "target": "Package",
+              "version": "[3.8.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "D:\\Intern\\MarketSignal\\MarketSignal.Infrastructure\\MarketSignal.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\Intern\\MarketSignal\\MarketSignal.Infrastructure\\MarketSignal.Infrastructure.csproj",
+        "projectName": "MarketSignal.Infrastructure",
+        "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Infrastructure\\MarketSignal.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\Edhi\\.nuget\\packages\\",
+        "outputPath": "D:\\Intern\\MarketSignal\\MarketSignal.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Edhi\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj": {
+                "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj"
+              },
+              "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj": {
+                "projectPath": "D:\\Intern\\MarketSignal\\MarketSignal.Domain\\MarketSignal.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.200"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.Extensions.Hosting.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Options.ConfigurationExtensions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.8.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.204/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "HnIRo54XsvE=",
+  "success": true,
+  "projectFilePath": "D:\\Intern\\MarketSignal\\MarketSignal.Application\\MarketSignal.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Edhi\\.nuget\\packages\\mongodb.bson\\3.8.1\\mongodb.bson.3.8.1.nupkg.sha512",
+    "C:\\Users\\Edhi\\.nuget\\packages\\system.memory\\4.5.5\\system.memory.4.5.5.nupkg.sha512",
+    "C:\\Users\\Edhi\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\5.0.0\\system.runtime.compilerservices.unsafe.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
